@@ -9,11 +9,13 @@ print("Does folder exist?", audio_folder.exists())
 print("Files:", list(audio_folder.iterdir()))
 
 
-model = whisper.load_model("tiny")
+model = whisper.load_model("base")
 
 audioFile = "test_audio.mp3"
 audio_path = audio_folder / audioFile
 
+
+print("using device: ", model.device)
 
 try:
     
